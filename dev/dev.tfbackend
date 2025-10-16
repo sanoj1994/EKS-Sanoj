@@ -1,0 +1,2 @@
+bucket="terraform-dev-state-bucket-sanojtech12"
+key="eks/terraform.tfstate"
